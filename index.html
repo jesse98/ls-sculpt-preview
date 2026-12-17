@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>LS Sculpt</title>
+<meta name="claude:search" content="Online store homepage for LS Sculpt, a sculpting activewear label: a legging, a zip jacket and a halter top in ivory, black, taupe and espresso. Shoppers switch colours, open a product view with photos and sizes, and add pieces to their selection. Quiet ivory and beige luxury look with a serif LS monogram, like a premium athleisure shop.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400;6..96,500&family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#f4f1eb;--paper:#fbf9f5;--tile:#e9e5dc;--ink:#1c1917;--mute:#6e675e;--line:#ddd6cb;--esp:#3b2a20;--taupe:#8a8072}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:110px;background:var(--bg)}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,"Helvetica Neue",Arial,sans-serif;overflow-x:clip}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;padding:0}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(--esp);outline-offset:2px}
+img{max-width:100%;display:block}
+.wrap{max-width:1360px;margin:0 auto;padding-inline:max(3vw,16px)}
+.serif{font-family:"Bodoni Moda",Didot,"Times New Roman",serif}
+.caps{font-family:"Cormorant Garamond",Garamond,serif;font-weight:600;text-transform:uppercase;letter-spacing:.24em;font-size:13px}
+
+.ann{background:var(--ink);color:#f4f1eb;text-align:center;padding:10px 16px}
+.ann p{margin:0}
+
+header{position:sticky;top:0;z-index:30;background:var(--paper);border-bottom:1px solid var(--line)}
+.bar{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;min-height:76px}
+.logo{font-family:"Bodoni Moda",Didot,serif;font-size:44px;line-height:1;letter-spacing:-.04em;font-weight:500}
+nav.links{display:flex;gap:26px}
+nav.links a{font-size:14px;padding:10px 0;border-bottom:1px solid transparent}
+nav.links a:hover{border-color:var(--ink)}
+.right{display:flex;justify-content:flex-end;align-items:center;gap:6px}
+.ib{width:44px;height:44px;display:grid;place-items:center}
+.ib svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.5}
+#selBtn{display:flex;align-items:center;gap:10px;font-weight:600;font-size:14px;min-height:44px}
+#count{width:34px;height:34px;border-radius:50%;border:1px solid var(--mute);display:grid;place-items:center;font-size:14px}
+#menuBtn{display:none}
+
+.hero{position:relative;background:var(--paper)}
+.slides{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
+.slides::-webkit-scrollbar{display:none}
+.slide{flex:0 0 100%;scroll-snap-align:start;display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr) minmax(0,.8fr);gap:8px;padding:8px;height:min(80vh,760px);min-height:520px}
+.slide img{width:100%;height:100%;object-fit:cover}
+.slide .copy{display:flex;flex-direction:column;justify-content:flex-end;padding:clamp(20px,3vw,48px);background:var(--bg)}
+.slide h1,.slide h2{font-family:"Bodoni Moda",Didot,serif;font-weight:400;font-size:clamp(38px,4.6vw,64px);line-height:1.02;margin:10px 0 14px;letter-spacing:-.01em}
+.slide p{margin:0 0 24px;color:var(--mute);max-width:34ch}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 28px;background:var(--ink);color:#f4f1eb;font-size:13px;font-weight:600;letter-spacing:.14em;text-transform:uppercase}
+.btn.line{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink)}
+.ctrl{position:absolute;left:max(3vw,24px);bottom:28px;display:none}
+.nav2{position:absolute;right:24px;bottom:24px;display:flex;gap:8px}
+.nav2 button{width:46px;height:46px;border-radius:50%;background:rgba(251,249,245,.92);display:grid;place-items:center;font-size:20px}
+.dots{display:flex;justify-content:center;gap:8px;padding:14px 0 4px}
+.dots i{width:28px;height:2px;background:var(--line)}.dots i.on{background:var(--ink)}
+
+section{padding-block:clamp(44px,6vw,88px)}
+.head{display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap;margin-bottom:26px}
+.head h2{font-family:"Bodoni Moda",Didot,serif;font-weight:400;font-size:clamp(30px,3.4vw,46px);line-height:1.05;margin:6px 0 0}
+.filters{display:flex;gap:8px;flex-wrap:wrap}
+.filters button{min-height:42px;padding:0 16px;border:1px solid var(--line);border-radius:22px;font-size:14px;display:flex;align-items:center;gap:8px;background:var(--paper)}
+.filters button i{width:14px;height:14px;border-radius:50%;box-shadow:inset 0 0 0 1px rgba(0,0,0,.18)}
+.filters button[aria-pressed=true]{border-color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink)}
+
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(12px,2vw,28px)}
+.card .ph{position:relative;aspect-ratio:4/5;background:var(--tile);overflow:hidden;display:block;width:100%}
+.card .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;padding:8% 10%;transition:opacity .35s}
+.card .ph img.alt{object-fit:cover;padding:0;opacity:0}
+.card .ph:hover img.alt,.card .ph:focus-visible img.alt{opacity:1}
+.tag{position:absolute;left:12px;top:12px;background:var(--paper);padding:4px 10px;font-size:12px;font-weight:500;z-index:1}
+.card .info{display:flex;justify-content:space-between;gap:12px;margin-top:14px}
+.card h3{margin:0;font-weight:500;font-size:16px}
+.card .c{color:var(--mute);font-size:14px}
+.card .pr{font-weight:500;white-space:nowrap}
+.sw{display:flex;gap:8px;margin-top:10px}
+.sw button{width:26px;height:26px;border-radius:50%;box-shadow:inset 0 0 0 1px rgba(0,0,0,.18);position:relative}
+.sw button::after{content:"";position:absolute;inset:-9px}
+.sw button[aria-pressed=true]{outline:1px solid var(--ink);outline-offset:3px}
+.sizes{display:flex;gap:6px;margin-top:12px;flex-wrap:wrap}
+.sizes button{min-width:44px;min-height:40px;border:1px solid var(--line);font-size:13px;background:var(--paper)}
+.sizes button:hover{border-color:var(--ink)}
+.sizes button[aria-pressed=true]{background:var(--ink);color:#f4f1eb;border-color:var(--ink)}
+.note{font-size:13px;color:var(--mute)}
+
+.colours{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.colours button{background:var(--tile);text-align:left;display:block}
+.colours .trio{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));align-items:end;gap:2px;padding:18px 12px 6px;aspect-ratio:1/1}
+.colours .trio img{width:100%;max-height:100%;object-fit:contain}
+.colours span{display:flex;justify-content:space-between;padding:12px 14px;border-top:1px solid var(--line);background:var(--paper)}
+
+.details{background:var(--paper)}
+.dgrid{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:10px}
+.dgrid figure{margin:0}
+.dgrid img{width:100%;aspect-ratio:1/1;object-fit:cover}
+.dgrid figure:first-child img{aspect-ratio:auto;height:100%;min-height:100%}
+.dgrid figure:first-child{grid-row:span 2;display:flex;flex-direction:column}
+.dgrid figure:first-child div{flex:1;min-height:0;overflow:hidden}
+.dgrid figcaption{padding-top:12px;text-align:center}
+.dgrid .txt{display:flex;flex-direction:column;justify-content:center;padding:clamp(18px,3vw,40px);background:var(--bg);grid-column:span 2}
+.dgrid .txt h2{font-family:"Bodoni Moda",Didot,serif;font-weight:400;font-size:clamp(28px,3vw,42px);line-height:1.08;margin:8px 0 12px}
+.dgrid .txt p{margin:0;color:var(--mute);max-width:52ch}
+
+.set{display:grid;grid-template-columns:repeat(2,minmax(0,1fr)) minmax(0,.9fr);gap:10px;align-items:stretch}
+.set img{width:100%;height:100%;object-fit:cover;aspect-ratio:3/4}
+.set .txt{display:flex;flex-direction:column;justify-content:center;padding:clamp(20px,3vw,44px);background:var(--paper)}
+.set h2{font-family:"Bodoni Moda",Didot,serif;font-weight:400;font-size:clamp(30px,3.2vw,44px);line-height:1.05;margin:8px 0 12px}
+.set p{color:var(--mute);margin:0 0 8px}
+.set .sum{display:flex;justify-content:space-between;border-top:1px solid var(--line);padding-top:12px;margin:12px 0 18px;font-weight:500}
+
+.perks{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;border-top:1px solid var(--line);padding-block:28px}
+.perks b{display:block;font-weight:500}.perks span{font-size:14px;color:var(--mute)}
+
+footer{background:var(--ink);color:#f4f1eb;padding-block:60px 28px}
+footer .g{display:grid;grid-template-columns:1.6fr repeat(3,minmax(0,1fr));gap:30px}
+footer .logo{font-size:56px;margin-bottom:6px}
+footer h4{margin:0 0 12px;font-weight:600;font-size:14px}
+footer a{display:block;font-size:14px;opacity:.72;padding:3px 0}footer a:hover{opacity:1}
+footer form{display:flex;border-bottom:1px solid #f4f1eb;margin-top:16px;max-width:420px}
+footer input{flex:1;min-height:48px;background:transparent;border:0;color:inherit;font:16px Inter,sans-serif}
+footer input::placeholder{color:inherit;opacity:.6}
+footer form button{padding:0 6px;min-height:48px;font-size:13px;font-weight:600;letter-spacing:.12em;text-transform:uppercase}
+#nlMsg{font-size:14px;min-height:22px;margin-top:8px}
+.legal{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:48px;font-size:13px;opacity:.65}
+
+.scrim{position:fixed;inset:0;background:rgba(28,25,23,.42);z-index:40;opacity:0;pointer-events:none;transition:.25s}
+.scrim.on{opacity:1;pointer-events:auto}
+.drawer{position:fixed;top:0;bottom:0;right:0;width:min(430px,100%);background:var(--paper);z-index:50;transform:translateX(100%);transition:.3s;display:flex;flex-direction:column}
+.drawer.on{transform:none}
+.drawer.left{left:0;right:auto;transform:translateX(-100%)}.drawer.left.on{transform:none}
+.dh{display:flex;justify-content:space-between;align-items:center;padding:10px 20px;border-bottom:1px solid var(--line)}
+.dh button{width:44px;height:44px;font-size:26px}
+.db{flex:1;overflow-y:auto;padding:16px 20px}
+.ship{font-size:14px;margin-bottom:12px}
+.meter{height:3px;background:var(--line);margin-top:8px}.meter i{display:block;height:100%;background:var(--ink)}
+.ln{display:grid;grid-template-columns:80px 1fr auto;gap:14px;padding:14px 0;border-bottom:1px solid var(--line);font-size:14px}
+.ln .t{background:var(--tile);aspect-ratio:4/5;display:grid;place-items:center;padding:6px}
+.ln .t img{max-height:100%;object-fit:contain}
+.ln b{display:block;font-weight:500}
+.qty{display:flex;align-items:center;gap:6px;margin-top:8px}
+.qty button{width:34px;height:34px;border:1px solid var(--line)}
+.df{padding:16px 20px;border-top:1px solid var(--line)}
+.df .tot{display:flex;justify-content:space-between;font-weight:600;margin-bottom:12px}
+.df .btn{width:100%}
+.empty{color:var(--mute);text-align:center;padding:56px 0}
+.mnav a{display:block;padding:15px 0;border-bottom:1px solid var(--line);font-size:17px}
+
+.pv{position:fixed;inset:0;z-index:55;display:none;align-items:center;justify-content:center;padding:16px}
+.pv.on{display:flex}
+.pv .box{background:var(--paper);width:min(1040px,100%);max-height:calc(100% - 16px);overflow:auto;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);position:relative}
+.pv .close{position:absolute;right:6px;top:6px;width:44px;height:44px;font-size:26px;z-index:2;background:var(--paper);border-radius:50%}
+.gal{background:var(--tile);display:flex;flex-direction:column}
+.gal .main{aspect-ratio:4/5;display:grid;place-items:center;overflow:hidden}
+.gal .main img{width:100%;height:100%;object-fit:contain}
+.gal .main img.cover{object-fit:cover}
+.thumbs{display:flex;gap:6px;padding:8px;overflow-x:auto}
+.thumbs button{flex:0 0 64px;height:80px;background:var(--paper);display:grid;place-items:center;overflow:hidden;border:1px solid transparent}
+.thumbs button[aria-pressed=true]{border-color:var(--ink)}
+.thumbs img{width:100%;height:100%;object-fit:cover}
+.pv .side{padding:clamp(20px,3vw,40px)}
+.pv h2{font-family:"Bodoni Moda",Didot,serif;font-weight:400;font-size:clamp(28px,3vw,40px);line-height:1.05;margin:8px 0 8px}
+.pv .price{font-size:18px;font-weight:500;margin-bottom:18px}
+.pv h4{margin:18px 0 6px;font-size:14px;font-weight:600}
+.pv ul{padding-left:18px;margin:6px 0 20px;color:var(--mute)}
+#pvAdd{width:100%;margin-top:18px}
+#pvMsg{font-size:14px;min-height:22px;margin-top:8px;color:var(--esp)}
+
+.toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,140px);background:var(--ink);color:#f4f1eb;padding:12px 20px;font-size:14px;z-index:60;transition:.3s}
+.toast.on{transform:translate(-50%,0)}
+
+@media(max-width:980px){
+  nav.links{display:none}#menuBtn{display:grid}
+  .slide{grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-rows:auto minmax(0,1fr);height:auto;min-height:0}
+  .slide .copy{grid-column:1/-1;order:-1;padding:24px 16px 20px}
+  .slide img{aspect-ratio:3/4;height:auto}
+  .nav2{display:none}
+  .colours{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .set{grid-template-columns:repeat(2,minmax(0,1fr))}.set .txt{grid-column:1/-1}
+  .perks{grid-template-columns:repeat(2,minmax(0,1fr))}
+  footer .g{grid-template-columns:repeat(2,minmax(0,1fr))}footer .g>div:first-child{grid-column:1/-1}
+}
+@media(max-width:720px){
+  .grid{grid-template-columns:minmax(0,1fr)}
+  .dgrid{grid-template-columns:repeat(2,minmax(0,1fr))}.dgrid figure:first-child{grid-row:auto;grid-column:1/-1}.dgrid .txt{grid-column:1/-1}
+  .pv{padding:0;align-items:stretch}.pv .box{grid-template-columns:minmax(0,1fr);max-height:100%}
+  #selBtn .lbl{display:none}
+  .logo{font-size:38px}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<div class="ann caps" aria-live="polite"><p id="annText">The signature collection — Move. Feel. Be you.</p></div>
+
+<header>
+  <div class="wrap bar">
+    <div>
+      <button class="ib" id="menuBtn" aria-label="Open menu"><svg viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+      <nav class="links" aria-label="Main"><a href="#shop" data-filter="all">Shop all</a><a href="#shop" data-open="legging">Leggings</a><a href="#shop" data-open="jacket">Jackets</a><a href="#shop" data-open="halter">Tops</a><a href="#colours">Colours</a></nav>
+    </div>
+    <a class="logo" href="#top" aria-label="LS Sculpt home">LS</a>
+    <div class="right">
+      <button id="selBtn" aria-label="Your selection"><span class="lbl">Your selection</span><span id="count">0</span></button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+  <div class="hero">
+    <div class="slides" id="slides" tabindex="0" aria-label="Featured edits"></div>
+    <div class="nav2"><button id="prev" aria-label="Previous edit">‹</button><button id="next" aria-label="Next edit">›</button></div>
+  </div>
+  <div class="dots" id="dots" style="background:var(--paper)"></div>
+
+  <section class="wrap" id="shop">
+    <div class="head">
+      <div><div class="caps">The signature collection</div><h2>Three pieces, four colours</h2></div>
+      <div class="filters" id="filters"></div>
+    </div>
+    <div class="grid" id="grid"></div>
+    <p class="note" style="margin-top:18px">Prices shown are placeholders until LS Sculpt sets them.</p>
+  </section>
+
+  <section class="wrap" id="colours" style="padding-top:0">
+    <div class="head"><div><div class="caps">Shop by colour</div><h2>Tone on tone</h2></div></div>
+    <div class="colours" id="colourTiles"></div>
+  </section>
+
+  <section class="details">
+    <div class="wrap dgrid">
+      <figure><div><img src="img/legging-ivory-back.jpg" alt="Back of the ivory Sculpt Legging showing the contoured seams" loading="lazy"></div><figcaption class="caps">Designed for a stronger you</figcaption></figure>
+      <figure><img src="img/legging-ivory-logo.jpg" alt="Embossed LS monogram on the waistband" loading="lazy"><figcaption class="caps">Signature detail, tone on tone</figcaption></figure>
+      <figure><img src="img/legging-taupe-seam.jpg" alt="Close-up of the sculpting seam in taupe" loading="lazy"><figcaption class="caps">Sculpting seams for a flatter fit</figcaption></figure>
+      <div class="txt"><div class="caps">The details</div><h2>Every line has a job</h2><p>Curved seams follow the body and shape it. The LS monogram is pressed into the fabric in the same colour, so it shows only up close. Nothing is printed, nothing to peel.</p></div>
+    </div>
+  </section>
+
+  <section class="wrap" id="set">
+    <div class="set">
+      <img src="img/jacket-taupe-front.jpg" alt="Taupe Sculpt Zip Jacket worn with matching shorts" loading="lazy">
+      <img src="img/legging-taupe-front.jpg" alt="Taupe Sculpt Legging worn with white sneakers" loading="lazy">
+      <div class="txt">
+        <div class="caps">Complete the set</div>
+        <h2>The taupe set</h2>
+        <p>The zip jacket and legging in matching taupe. Activewear for a more intentional you.</p>
+        <div class="sizes" id="setSizes" role="group" aria-label="Size"></div>
+        <div class="sum"><span>Jacket + legging</span><span id="setPrice"></span></div>
+        <button class="btn" id="addSet">Add the set</button>
+        <div id="setMsg" class="note" role="status" style="min-height:22px;margin-top:8px"></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <div class="perks">
+      <div><b>Free shipping</b><span>On orders over $150</span></div>
+      <div><b>Free returns</b><span>Within 30 days</span></div>
+      <div><b>Size help</b><span>Message us for fit advice</span></div>
+      <div><b>Gift wrapping</b><span>Add at checkout</span></div>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap g">
+    <div>
+      <div class="logo">LS</div>
+      <div class="caps" style="opacity:.8">Activewear for a more intentional you</div>
+      <form id="nl" novalidate>
+        <input id="email" type="email" placeholder="Email for early access" aria-label="Email address" autocomplete="email">
+        <button>Join</button>
+      </form>
+      <div id="nlMsg" role="status"></div>
+    </div>
+    <div><h4>Shop</h4><a href="#shop">Sculpt Legging</a><a href="#shop">Sculpt Zip Jacket</a><a href="#shop">Sculpt Halter Top</a><a href="#colours">Shop by colour</a></div>
+    <div><h4>Help</h4><a href="#top">Shipping</a><a href="#top">Returns</a><a href="#top">Size guide</a><a href="#top">Contact</a></div>
+    <div><h4>Follow</h4><a href="#top">Instagram</a><a href="#top">TikTok</a><a href="#top">Pinterest</a></div>
+  </div>
+  <div class="wrap legal"><span>© 2026 LS Sculpt</span><span>Privacy · Terms</span></div>
+</footer>
+
+<div class="scrim" id="scrim"></div>
+<aside class="drawer" id="sel" aria-label="Your selection">
+  <div class="dh"><span class="caps">Your selection</span><button id="selClose" aria-label="Close">×</button></div>
+  <div class="db" id="selBody"></div>
+  <div class="df" id="selFoot"></div>
+</aside>
+<aside class="drawer left" id="mnav" aria-label="Menu">
+  <div class="dh"><span class="caps">Menu</span><button id="mClose" aria-label="Close menu">×</button></div>
+  <div class="db mnav"><a href="#shop" data-filter="all">Shop all</a><a href="#shop" data-open="legging">Sculpt Legging</a><a href="#shop" data-open="jacket">Sculpt Zip Jacket</a><a href="#shop" data-open="halter">Sculpt Halter Top</a><a href="#colours">Shop by colour</a><a href="#set">The taupe set</a></div>
+</aside>
+<div class="pv" id="pv" role="dialog" aria-modal="true" aria-labelledby="pvTitle">
+  <div class="box">
+    <button class="close" id="pvClose" aria-label="Close">×</button>
+    <div class="gal"><div class="main" id="pvMain"></div><div class="thumbs" id="pvThumbs"></div></div>
+    <div class="side">
+      <div class="caps">LS Sculpt</div>
+      <h2 id="pvTitle"></h2>
+      <div class="price" id="pvPrice"></div>
+      <h4>Colour: <span id="pvColName" style="font-weight:400"></span></h4>
+      <div class="sw" id="pvSw"></div>
+      <h4>Size</h4>
+      <div class="sizes" id="pvSizes" role="group" aria-label="Size"></div>
+      <button class="btn" id="pvAdd">Add to selection</button>
+      <div id="pvMsg" role="status"></div>
+      <h4>Details</h4>
+      <ul id="pvList"></ul>
+    </div>
+  </div>
+</div>
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const COL={ivory:['Ivory','#ece6d8'],black:['Black','#1d1c1b'],taupe:['Taupe','#8f8577'],espresso:['Espresso','#4a2f22']};
+const SIZES=['XS','S','M','L','XL'];
+const P={
+ legging:{n:'Sculpt Legging',p:89,tag:'Best seller',
+  pts:['High waist with the LS monogram pressed into the band','Curved sculpting seams down the front and back','Full length, smooth matte finish'],
+  model:{ivory:['legging-ivory-front','legging-ivory-back','legging-ivory-logo','legging-ivory-seam'],taupe:['legging-taupe-front','legging-taupe-back','legging-taupe-logo','legging-taupe-seam']}},
+ jacket:{n:'Sculpt Zip Jacket',p:109,tag:'New',
+  pts:['Fitted, cropped at the hip with a curved hem','Full-length zip and stand collar','Thumbholes and sculpting seams through the body'],
+  model:{ivory:['jacket-ivory-front','jacket-ivory-back','jacket-ivory-logo','jacket-ivory-seam'],taupe:['jacket-taupe-front','jacket-taupe-back']}},
+ halter:{n:'Sculpt Halter Top',p:65,tag:'New',
+  pts:['Halter neck with a V front','Cropped length with curved seams','Tone-on-tone LS monogram at the hem'],
+  model:{ivory:['halter-ivory-front','halter-ivory-back','halter-ivory-logo','halter-ivory-seam']}}
+};
+const KEYS=Object.keys(P);
+const cut=(k,c)=>k==='halter'&&c==='ivory'?'img/halter-ivory-studio.jpg':`img/${k}-${c}.jpg`;
+const pick={legging:'ivory',jacket:'ivory',halter:'ivory'};
+const size={};
+const aud=n=>'$'+n+' AUD';
+
+// hero
+const SL=[
+ {t:'The Ivory Edit',h:'Move. Feel. Be you.',p:'The Sculpt Legging in ivory, with seams that follow every line.',a:'legging',c:'ivory',img:['legging-ivory-front','legging-ivory-back']},
+ {t:'The Taupe Set',h:'Made to match',p:'Zip jacket and legging in one quiet taupe.',a:'jacket',c:'taupe',img:['jacket-taupe-front','legging-taupe-front'],two:1},
+ {t:'The Halter',h:'Designed for a stronger you',p:'A cropped halter with an open back and a pressed LS monogram.',a:'halter',c:'ivory',img:['halter-ivory-front','halter-ivory-back']}
+];
+$('slides').innerHTML=SL.map((s,i)=>`<div class="slide${s.two?' two':''}"><div class="copy"><div class="caps">${s.t}</div>${i?'<h2>':'<h1>'}${s.h}${i?'</h2>':'</h1>'}<p>${s.p}</p><div><button class="btn" data-open="${s.a}" data-c="${s.c}">Shop now</button></div></div>${s.img.map(x=>`<img src="img/${x}.jpg" alt="" ${i?'loading="lazy"':''}>`).join('')}</div>`).join('');
+$('dots').innerHTML=SL.map((_,i)=>`<i class="${i?'':'on'}"></i>`).join('');
+const sl=$('slides');let cur=0;
+const go=i=>{cur=(i+SL.length)%SL.length;sl.scrollTo({left:cur*sl.clientWidth,behavior:'smooth'})};
+$('prev').onclick=()=>go(cur-1);$('next').onclick=()=>go(cur+1);
+sl.addEventListener('keydown',e=>{if(e.key==='ArrowLeft')go(cur-1);if(e.key==='ArrowRight')go(cur+1)});
+sl.addEventListener('scroll',()=>{cur=Math.round(sl.scrollLeft/sl.clientWidth);[...$('dots').children].forEach((d,j)=>d.className=j===cur?'on':'')},{passive:true});
+
+// filters + grid
+let filter='all';
+$('filters').innerHTML=`<button data-filter="all" aria-pressed="true">All colours</button>`+Object.keys(COL).map(c=>`<button data-filter="${c}" aria-pressed="false"><i style="background:${COL[c][1]}"></i>${COL[c][0]}</button>`).join('');
+const card=k=>{const x=P[k],c=pick[k],alt=x.model[c]?.[0];return `<article class="card">
+  <button class="ph" data-open="${k}" aria-label="View ${x.n} in ${COL[c][0]}"><span class="tag">${x.tag}</span><img src="${cut(k,c)}" alt="${x.n} in ${COL[c][0]}">${alt?`<img class="alt" src="img/${alt}.jpg" alt="" loading="lazy">`:''}</button>
+  <div class="info"><div><h3>${x.n}</h3><div class="c">${COL[c][0]}</div></div><div class="pr">${aud(x.p)}</div></div>
+  <div class="sw">${Object.keys(COL).map(o=>`<button data-sw="${k}:${o}" style="background:${COL[o][1]}" aria-pressed="${o===c}" aria-label="${COL[o][0]}"></button>`).join('')}</div>
+  <div class="sizes" role="group" aria-label="Add ${x.n} in size">${SIZES.map(s=>`<button data-add="${k}:${s}">${s}</button>`).join('')}</div>
+ </article>`};
+const drawGrid=()=>{$('grid').innerHTML=KEYS.map(card).join('');[...$('filters').children].forEach(b=>b.setAttribute('aria-pressed',b.dataset.filter===filter))};
+const setFilter=f=>{filter=f;if(f!=='all')KEYS.forEach(k=>pick[k]=f);drawGrid()};
+
+$('colourTiles').innerHTML=Object.keys(COL).map(c=>`<button data-filter="${c}" data-go="shop"><div class="trio">${KEYS.map(k=>`<img src="${cut(k,c)}" alt="" loading="lazy">`).join('')}</div><span><b style="font-weight:500">${COL[c][0]}</b><span style="padding:0;border:0;background:none">Shop →</span></span></button>`).join('');
+
+// set
+let setSize='';
+$('setSizes').innerHTML=SIZES.map(s=>`<button data-setsize="${s}" aria-pressed="false">${s}</button>`).join('');
+$('setPrice').textContent=aud(P.jacket.p+P.legging.p);
+
+// selection
+const sel=[];
+const FREE=150;
+const toast=t=>{const e=$('toast');e.textContent=t;e.classList.add('on');clearTimeout(e._t);e._t=setTimeout(()=>e.classList.remove('on'),2200)};
+const add=(k,c,s,quiet)=>{const e=sel.find(x=>x.k===k&&x.c===c&&x.s===s);e?e.q++:sel.push({k,c,s,q:1});drawSel();if(!quiet)toast(`Added ${P[k].n}, ${COL[c][0]}, ${s}`)};
+const drawSel=()=>{
+  const n=sel.reduce((a,b)=>a+b.q,0),sub=sel.reduce((a,b)=>a+b.q*P[b.k].p,0);
+  $('count').textContent=n;
+  if(!n){$('selBody').innerHTML='<p class="empty">Your selection is empty.</p>';$('selFoot').innerHTML='<a class="btn line" href="#shop" data-close style="width:100%">Shop the collection</a>';return}
+  const left=Math.max(0,FREE-sub);
+  $('selBody').innerHTML=`<div class="ship">${left?`$${left} away from free shipping`:'Free shipping unlocked'}<div class="meter"><i style="width:${Math.min(100,sub/FREE*100)}%"></i></div></div>`+
+   sel.map((x,i)=>`<div class="ln"><div class="t"><img src="${cut(x.k,x.c)}" alt=""></div><div><b>${P[x.k].n}</b>${COL[x.c][0]} · ${x.s}<div class="qty"><button data-q="${i}:-1" aria-label="One fewer">−</button><span>${x.q}</span><button data-q="${i}:1" aria-label="One more">+</button></div></div><div>$${P[x.k].p*x.q}</div></div>`).join('');
+  $('selFoot').innerHTML=`<div class="tot"><span>Subtotal</span><span>${aud(sub)}</span></div><button class="btn" id="checkout">Checkout</button><p class="note" style="text-align:center;margin:10px 0 0">Shipping calculated at checkout.</p>`;
+};
+
+// product view
+let pvK='legging',pvSize='',pvImg=0;
+const gallery=()=>{const c=pick[pvK];return [cut(pvK,c),...(P[pvK].model[c]||[]).map(x=>`img/${x}.jpg`)]};
+const drawPv=()=>{
+  const x=P[pvK],c=pick[pvK],g=gallery();if(pvImg>=g.length)pvImg=0;
+  $('pvTitle').textContent=x.n;$('pvPrice').textContent=aud(x.p);$('pvColName').textContent=COL[c][0];
+  $('pvMain').innerHTML=`<img src="${g[pvImg]}" alt="${x.n} in ${COL[c][0]}" class="${pvImg?'cover':''}">`;
+  $('pvThumbs').innerHTML=g.length>1?g.map((s,i)=>`<button data-th="${i}" aria-pressed="${i===pvImg}" aria-label="Photo ${i+1}"><img src="${s}" alt=""></button>`).join(''):'';
+  $('pvSw').innerHTML=Object.keys(COL).map(o=>`<button data-pvc="${o}" style="background:${COL[o][1]}" aria-pressed="${o===c}" aria-label="${COL[o][0]}"></button>`).join('');
+  $('pvSizes').innerHTML=SIZES.map(s=>`<button data-pvs="${s}" aria-pressed="${s===pvSize}">${s}</button>`).join('');
+  $('pvList').innerHTML=x.pts.map(t=>`<li>${t}</li>`).join('');
+  $('pvMsg').textContent='';
+};
+const openPv=(k,c)=>{pvK=k;if(c)pick[k]=c;pvSize='';pvImg=0;drawPv();$('pv').classList.add('on');$('scrim').classList.add('on');$('pvClose').focus()};
+
+const closeAll=()=>{['sel','mnav'].forEach(x=>$(x).classList.remove('on'));$('pv').classList.remove('on');$('scrim').classList.remove('on');drawGrid()};
+$('selBtn').onclick=()=>{$('sel').classList.add('on');$('scrim').classList.add('on')};
+$('menuBtn').onclick=()=>{$('mnav').classList.add('on');$('scrim').classList.add('on')};
+['selClose','mClose','pvClose','scrim'].forEach(i=>$(i).onclick=closeAll);
+$('pv').addEventListener('click',e=>{if(e.target===$('pv'))closeAll()});
+addEventListener('keydown',e=>{if(e.key==='Escape')closeAll()});
+
+document.addEventListener('click',e=>{
+  const t=e.target.closest('button,a');if(!t)return;const d=t.dataset;
+  if(d.open){e.preventDefault();$('mnav').classList.remove('on');openPv(d.open,d.c)}
+  else if(d.filter){setFilter(d.filter);if(t.closest('.mnav'))closeAll();if(d.go)$('shop').scrollIntoView({behavior:'smooth'})}
+  else if(d.sw){const[k,c]=d.sw.split(':');pick[k]=c;filter='all';drawGrid()}
+  else if(d.add){const[k,s]=d.add.split(':');add(k,pick[k],s)}
+  else if(d.q){const[i,v]=d.q.split(':').map(Number);sel[i].q+=v;if(sel[i].q<1)sel.splice(i,1);drawSel()}
+  else if(d.th){pvImg=+d.th;drawPv()}
+  else if(d.pvc){pick[pvK]=d.pvc;pvImg=0;drawPv()}
+  else if(d.pvs){pvSize=d.pvs;drawPv()}
+  else if(d.setsize){setSize=d.setsize;[...$('setSizes').children].forEach(b=>b.setAttribute('aria-pressed',b===t));$('setMsg').textContent=''}
+  else if(d.close!==undefined)closeAll();
+  else if(t.id==='checkout')toast('Checkout connects once the store is live');
+});
+$('pvAdd').onclick=()=>{if(!pvSize){$('pvMsg').textContent='Choose a size first.';return}add(pvK,pick[pvK],pvSize);closeAll()};
+$('addSet').onclick=()=>{if(!setSize){$('setMsg').textContent='Choose a size first.';return}add('jacket','taupe',setSize,1);add('legging','taupe',setSize,1);toast(`Added the taupe set in ${setSize}`)};
+
+const ANN=['The signature collection — Move. Feel. Be you.','Free shipping on orders over $150'];
+let ai=0;if(!matchMedia('(prefers-reduced-motion: reduce)').matches)setInterval(()=>{ai=(ai+1)%ANN.length;$('annText').textContent=ANN[ai]},5000);
+
+$('nl').addEventListener('submit',e=>{e.preventDefault();const v=$('email').value.trim();if(/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(v)){$('nlMsg').textContent='Thank you. Sign-up isn’t connected yet, so nothing was sent.';$('nl').reset()}else $('nlMsg').textContent='Please enter a valid email address.'});
+
+drawGrid();drawSel();
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
